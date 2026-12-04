@@ -6,6 +6,7 @@ standards:
 symbol: ZAMA
 decimals: 18
 icons:
+  - icon.svg
   - icon.png
-color: "#090705"
+color: "#070604"
 ---
