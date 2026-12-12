@@ -8,7 +8,10 @@ links:
     url: "https://streamr.com"
 symbol: DATA
 decimals: 18
-icons: []
+icons:
+  - icon.svg
+  - icon.png
+color: "#ff5c00"
 ---
 
 Streamr provides a complete system to tokenize the value of real-time data to enable a new way for machines and people to trade it on a decentralised P2P network.
