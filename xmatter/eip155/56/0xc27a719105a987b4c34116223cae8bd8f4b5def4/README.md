@@ -8,4 +8,9 @@ decimals: 18
 icons:
   - icon.png
 color: "#dddddd"
+links:
+  - name: website
+    url: "https://explorer-endurance.fusionist.io/accounts"
 ---
+
+This token is malicious do not interact
