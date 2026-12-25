@@ -6,6 +6,8 @@ standards:
 symbol: OPCT
 decimals: 18
 icons:
+  - icon.svg
+  - icon.png
   - icon.jpg
-color: "#3b6ab7"
+color: "#7fb8ff"
 ---
