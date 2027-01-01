@@ -8,8 +8,9 @@ name: Bax
 provenance: "https://github.com/trustwallet/assets"
 standards:
   - erc20
-color: "#56b4cc"
+color: "#9d3283"
 icons:
+  - icon.svg
   - icon.png
 ---
 
